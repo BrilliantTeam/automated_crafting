@@ -183,7 +183,7 @@ public final class MachinePanel implements Listener {
             Method[] methods;
             try {
                 methods = plugin.getClass().getMethods();
-            } catch (LinkageError e) {
+            } catch (LinkageError | RuntimeException e) {
                 continue;
             }
             for (Method method : methods) {
