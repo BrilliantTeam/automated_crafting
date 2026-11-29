@@ -40,7 +40,6 @@ import java.util.Optional;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 
-
 public class CrafterRegistryImpl extends CrafterRegistry {
     public static final int VERSION = 2;
     private ScheduledTask mainTick;

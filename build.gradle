@@ -14,7 +14,7 @@ java {
 compileJava.options.encoding = 'UTF-8'
 
 ext {
-    minecraftVersion = '26.3.build.181-stable'
+    minecraftVersion = '26.3.build.265-stable'
 }
 
 repositories {

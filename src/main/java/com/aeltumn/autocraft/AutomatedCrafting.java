@@ -72,7 +72,6 @@ public class AutomatedCrafting extends JavaPlugin implements MachineScreen.Sourc
         return false;
     }
 
-
     public CrafterRegistry getCrafterRegistry() {
         return registry;
     }

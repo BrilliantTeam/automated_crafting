@@ -4,7 +4,7 @@ version: 2.6.2
 description: An open-source autocrafting plugin for Bukkit.
 authors:
  - Aeltumn
-api-version: '1.21'
+api-version: '26.3'
 load: STARTUP
 depend: [NBTAPI]
 softdepend: [BrilliantLimitSign]

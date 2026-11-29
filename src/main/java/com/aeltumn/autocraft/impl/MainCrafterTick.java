@@ -7,7 +7,6 @@ import com.aeltumn.autocraft.helpers.ScheduleUtil;
 import org.bukkit.Bukkit;
 import org.bukkit.Chunk;
 import org.bukkit.World;
-import org.bukkit.scheduler.BukkitRunnable;
 
 import java.util.Objects;
 
