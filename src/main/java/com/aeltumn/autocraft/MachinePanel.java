@@ -81,7 +81,7 @@ public final class MachinePanel implements Listener {
     private static final Map<String, String> ICONS = Map.ofEntries(Map.entry("物品複製器", "duper"), Map.entry("物品打包器", "packer"),
             Map.entry("經驗搜集器", "exp_hopper"), Map.entry("物品回流器", "reflux"), Map.entry("物品傳輸器", "transporter_in"),
             Map.entry("動物餵食器", "feeder"), Map.entry("實體打擊器", "damager"), Map.entry("方塊破壞器", "breaker"),
-            Map.entry("方塊放置器", "placer"), Map.entry("銷毀儲物箱", "trash"), Map.entry("紅石剝皮器", "stripper"),
+            Map.entry("方塊放置器", "placer"), Map.entry("物品銷毀器", "trash"), Map.entry("紅石剝皮器", "stripper"),
             Map.entry("紅石土徑器", "pather"), Map.entry("物品過濾", "hopper"),
             Map.entry("輝煌合成器", "crafter"));
 
