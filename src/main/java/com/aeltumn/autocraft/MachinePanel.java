@@ -19,6 +19,7 @@ import org.bukkit.Tag;
 import org.bukkit.block.Block;
 import org.bukkit.block.data.Waterlogged;
 import org.bukkit.entity.Player;
+import org.bukkit.event.Event;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
@@ -48,8 +49,22 @@ public final class MachinePanel implements Listener {
         Bukkit.getPluginManager().registerEvents(this, plugin);
     }
 
-    @EventHandler(priority = EventPriority.LOW, ignoreCancelled = true)
+    private static final Map<UUID, Long> SWALLOW = new java.util.concurrent.ConcurrentHashMap<>();
+
+    public static void swallow(Player player) {
+        SWALLOW.put(player.getUniqueId(), System.currentTimeMillis());
+    }
+
+    @EventHandler(priority = EventPriority.LOWEST)
+    public void onOffHand(PlayerInteractEvent event) {
+        if (event.getHand() != EquipmentSlot.OFF_HAND) return;
+        Long at = SWALLOW.remove(event.getPlayer().getUniqueId());
+        if (at != null && System.currentTimeMillis() - at < 250) event.setCancelled(true);
+    }
+
+    @EventHandler(priority = EventPriority.LOW)
     public void onInteract(PlayerInteractEvent event) {
+        if (event.useItemInHand() == Event.Result.DENY) return;
         if (event.getAction() != Action.RIGHT_CLICK_BLOCK || event.getHand() != EquipmentSlot.HAND) return;
         Player player = event.getPlayer();
         Block block = event.getClickedBlock();
@@ -58,6 +73,7 @@ public final class MachinePanel implements Listener {
         Dialog dialog = collect(player, block);
         if (dialog == null) return;
         event.setCancelled(true);
+        swallow(player);
         player.showDialog(dialog);
         opened(player, dialog);
     }
