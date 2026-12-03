@@ -1,5 +1,6 @@
 package com.aeltumn.autocraft;
 
+import Rice.Chen.MachineCore.MachineSkin;
 import Rice.Chen.MachineCore.MachineView;
 import Rice.Chen.MachineCore.MachineScreen;
 import Rice.Chen.MachineCore.MachinePanel;

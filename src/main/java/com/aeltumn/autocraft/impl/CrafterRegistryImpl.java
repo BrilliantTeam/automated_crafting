@@ -2,7 +2,7 @@ package com.aeltumn.autocraft.impl;
 
 import com.aeltumn.autocraft.AutomatedCrafting;
 import com.aeltumn.autocraft.ConfigFile;
-import com.aeltumn.autocraft.MachineSkin;
+import Rice.Chen.MachineCore.MachineSkin;
 import com.aeltumn.autocraft.api.*;
 import com.aeltumn.autocraft.helpers.ReflectionHelper;
 import com.aeltumn.autocraft.helpers.SerializedItem;
