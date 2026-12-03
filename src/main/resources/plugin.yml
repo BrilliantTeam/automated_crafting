@@ -6,7 +6,7 @@ authors:
  - Aeltumn
 api-version: '26.3'
 load: STARTUP
-depend: [NBTAPI]
+depend: [BrilliantMachineCore, NBTAPI]
 softdepend: [BrilliantLimitSign]
 folia-supported: true
 libraries:
