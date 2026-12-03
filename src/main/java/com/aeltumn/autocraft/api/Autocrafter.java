@@ -1,12 +1,12 @@
 package com.aeltumn.autocraft.api;
 
+import Rice.Chen.MachineCore.PackerBridge;
+import Rice.Chen.MachineCore.DropperOutput;
 import com.aeltumn.autocraft.AutomatedCrafting;
 import com.aeltumn.autocraft.ConfigFile;
 import com.aeltumn.autocraft.CreationListener;
-import com.aeltumn.autocraft.helpers.DropperOutput;
 import com.aeltumn.autocraft.helpers.ExpHopperBridge;
 import com.aeltumn.autocraft.helpers.LimitSignBridge;
-import com.aeltumn.autocraft.helpers.PackerBridge;
 import com.aeltumn.autocraft.helpers.TrashChestBridge;
 import org.bukkit.Chunk;
 import org.bukkit.Location;

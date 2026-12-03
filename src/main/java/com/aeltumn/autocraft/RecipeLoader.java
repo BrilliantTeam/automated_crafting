@@ -1,8 +1,8 @@
 package com.aeltumn.autocraft;
 
+import Rice.Chen.MachineCore.DropperOutput;
 import com.aeltumn.autocraft.api.CraftingRecipe;
 import com.aeltumn.autocraft.api.RecipeType;
-import com.aeltumn.autocraft.helpers.DropperOutput;
 import com.aeltumn.autocraft.helpers.LRUCache;
 import com.aeltumn.autocraft.impl.BukkitRecipe;
 import com.aeltumn.autocraft.impl.recipes.FireworksRecipe;

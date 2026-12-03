@@ -1,5 +1,6 @@
 package com.aeltumn.autocraft;
 
+import Rice.Chen.MachineCore.DropperOutput;
 import Rice.Chen.MachineCore.MachineSkin;
 import Rice.Chen.MachineCore.MachineView;
 import Rice.Chen.MachineCore.MachineScreen;
@@ -12,7 +13,6 @@ import org.bukkit.block.data.Directional;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;
-import com.aeltumn.autocraft.helpers.DropperOutput;
 import java.util.List;
 import java.util.Map;
 import com.google.gson.Gson;
